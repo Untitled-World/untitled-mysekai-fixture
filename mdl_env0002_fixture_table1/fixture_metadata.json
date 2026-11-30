@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7124178732093301864
+  },
+  "m_Name": "fixture_metadata",
+  "stackEnables": {
+    "array": [
+      {
+        "columns": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "columns": [
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "stackHeight": 0.2199999988079071,
+  "motionArea": {
+    "array": []
+  },
+  "cutsceneArea": {
+    "array": []
+  },
+  "AddUsingGrid": {
+    "array": []
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1465714750410391859
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3728647000138807663
+  },
+  "m_Name": "",
+  "_animator": {
+    "m_FileID": 0,
+    "m_PathID": -1716239522901264441
+  },
+  "_eyeMaterial": {
+    "m_FileID": 0,
+    "m_PathID": 854028561672635621
+  },
+  "_mouthMaterial": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "_spriteRoot": {
+    "m_FileID": 0,
+    "m_PathID": 3475243037763917866
+  },
+  "_headRoot": {
+    "m_FileID": 0,
+    "m_PathID": -4062420319944863518
+  },
+  "_spineRoot": {
+    "m_FileID": 0,
+    "m_PathID": -6679720396136133849
+  },
+  "_hipsRoot": {
+    "m_FileID": 0,
+    "m_PathID": -579299640458349848
+  }
+}
