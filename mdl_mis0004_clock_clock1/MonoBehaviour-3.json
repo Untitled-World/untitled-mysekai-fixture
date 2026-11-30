@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6160173035447219881
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7587040062939050111
+  },
+  "m_Name": "",
+  "actionTriggerName": "",
+  "triggerMinutes": [],
+  "hourMesh": {
+    "m_FileID": 0,
+    "m_PathID": 7296692861586131890
+  },
+  "minuteMesh": {
+    "m_FileID": 0,
+    "m_PathID": 4709144782991022298
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-mysekai-fixture",
+  "kind": "mysekai_fixture",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-mysekai-fixture/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-mysekai-fixture/",
+  "status": "ready"
+}

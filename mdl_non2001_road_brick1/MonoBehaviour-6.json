@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2843401014664601230
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1309259429889953963
+  },
+  "m_Name": "",
+  "_roadViewDataList": [
+    {
+      "_cellType": 0,
+      "_cell": {
+        "m_FileID": 0,
+        "m_PathID": 4442160293322758861
+      }
+    },
+    {
+      "_cellType": 1,
+      "_cell": {
+        "m_FileID": 0,
+        "m_PathID": -3175832980363198999
+      }
+    },
+    {
+      "_cellType": 2,
+      "_cell": {
+        "m_FileID": 0,
+        "m_PathID": -5169940840839117605
+      }
+    },
+    {
+      "_cellType": 3,
+      "_cell": {
+        "m_FileID": 0,
+        "m_PathID": -6040144315623807808
+      }
+    }
+  ]
+}

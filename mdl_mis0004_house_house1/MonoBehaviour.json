@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5845769287675700092
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7284142967229802248
+  },
+  "m_Name": "",
+  "insideDoorActionPoint": {
+    "m_FileID": 0,
+    "m_PathID": -8264187682368439258
+  },
+  "outsideDoorActionPoint": {
+    "m_FileID": 0,
+    "m_PathID": -365447540366123902
+  },
+  "_animator": {
+    "m_FileID": 0,
+    "m_PathID": 1597016627724044345
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5479071477349571960
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7587040062939050111
+  },
+  "m_Name": "",
+  "actionTriggerName": "StartGimmick",
+  "triggerMinutes": [
+    0,
+    15,
+    30,
+    45
+  ],
+  "hourMesh": {
+    "m_FileID": 0,
+    "m_PathID": -9169700326515624746
+  },
+  "minuteMesh": {
+    "m_FileID": 0,
+    "m_PathID": 402303792029852947
+  }
+}

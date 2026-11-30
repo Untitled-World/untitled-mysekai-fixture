@@ -1,0 +1,142 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4051309852767799347
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6493389565524742866
+  },
+  "m_Name": "",
+  "_poleViewDataList": [
+    {
+      "_poleType": 0,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 996158047389854180
+      }
+    },
+    {
+      "_poleType": 1,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 520073397579973135
+      }
+    },
+    {
+      "_poleType": 2,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 6212204821726535598
+      }
+    },
+    {
+      "_poleType": 3,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": -7730406470260116801
+      }
+    },
+    {
+      "_poleType": 4,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 1686983201837942066
+      }
+    },
+    {
+      "_poleType": 5,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": -113159543416301362
+      }
+    },
+    {
+      "_poleType": 6,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": -6577613915372206801
+      }
+    },
+    {
+      "_poleType": 7,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 6502241983957992873
+      }
+    },
+    {
+      "_poleType": 8,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 5417299017805025626
+      }
+    }
+  ],
+  "_wingViewDataList": [
+    {
+      "_wingType": 0,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": -4545018316835824764
+      }
+    },
+    {
+      "_wingType": 1,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 274824690812156379
+      }
+    },
+    {
+      "_wingType": 2,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 8654347076125229688
+      }
+    },
+    {
+      "_wingType": 3,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 2513025733625507576
+      }
+    },
+    {
+      "_wingType": 4,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 6073673712173034735
+      }
+    },
+    {
+      "_wingType": 5,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 5358269378561683459
+      }
+    },
+    {
+      "_wingType": 6,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 8294825289464629277
+      }
+    },
+    {
+      "_wingType": 7,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 2718447167822453570
+      }
+    },
+    {
+      "_wingType": 8,
+      "_view": {
+        "m_FileID": 0,
+        "m_PathID": 7361366312132102796
+      }
+    }
+  ]
+}
