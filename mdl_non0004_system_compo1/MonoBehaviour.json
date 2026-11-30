@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4853635529878526378
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2821354710257191335
+  },
+  "m_Name": "",
+  "m_OverrideArea": 0,
+  "m_Area": 0,
+  "m_IgnoreFromBuild": 0,
+  "m_AffectedAgents": [
+    -1
+  ]
+}
