@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -545347147734700914
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8750601004090737392
+  },
+  "m_Name": "",
+  "_isTree": 0,
+  "_animator": {
+    "m_FileID": 0,
+    "m_PathID": 442952662884696997
+  },
+  "_attachPoints": [
+    {
+      "StartLoc": {
+        "m_FileID": 0,
+        "m_PathID": -7397895208360619870
+      },
+      "EndLoc": {
+        "m_FileID": 0,
+        "m_PathID": -2615240201424068336
+      },
+      "IsUsing": 0,
+      "CharacterId": 0
+    },
+    {
+      "StartLoc": {
+        "m_FileID": 0,
+        "m_PathID": -9032204933417809825
+      },
+      "EndLoc": {
+        "m_FileID": 0,
+        "m_PathID": 5122185865884012373
+      },
+      "IsUsing": 0,
+      "CharacterId": 0
+    }
+  ],
+  "_collider": {
+    "m_FileID": 0,
+    "m_PathID": -7594287631222655388
+  },
+  "_fixtureActivateEffect": [],
+  "_fixtureUsingCharacterDataList": []
+}
