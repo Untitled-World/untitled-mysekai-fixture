@@ -3,8 +3,8 @@
   "name": "untitled-mysekai-fixture",
   "kind": "mysekai_fixture",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-30T13:02:19.472454+00:00",
-  "bundleCount": 1638,
+  "updatedAt": "2026-12-05T15:20:20.189280+00:00",
+  "bundleCount": 1640,
   "fileCount": 8331,
   "totalBytes": 184610178,
   "files": [
@@ -69587,6 +69587,13 @@
       "size": 491253
     },
     {
+      "path": "bundles/mysekai/fixture/mdl_env0004_house_house1_add_grid",
+      "bundleName": "mysekai/fixture/mdl_env0004_house_house1_add_grid",
+      "sha256": "9ea0076ea362eaa3d38ec022d3e2f069016cdbe703f19b5c938283a806bbe1b0",
+      "size": 63153,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/fixture/mdl_env0004_system_chest1",
       "bundleName": "mysekai/fixture/mdl_env0004_system_chest1",
       "sha256": "e343fbffa93e8a1dfc1ba5ca3cb54aa68227a63990e92f285a31ca93c2436162",
@@ -76481,11 +76488,18 @@
       "size": 105784
     },
     {
+      "path": "bundles/mysekai/fixture/road_common",
+      "bundleName": "mysekai/fixture/road_common",
+      "sha256": "14ebc56b4fdec6cf49055091208e0be440dbe805c43446417affd2d4b8746746",
+      "size": 4588,
+      "status": "bundle-only"
+    },
+    {
       "path": "bundles/mysekai/fixture/tex_common",
       "bundleName": "mysekai/fixture/tex_common",
       "sha256": "ba1049e80622086804a77525d6e6e5ff2ef65e20c78c047168fd8168cec6fccd",
       "size": 135131
     }
   ],
-  "bundleBytes": 187925089
+  "bundleBytes": 187992830
 }
