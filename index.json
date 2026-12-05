@@ -3,10 +3,10 @@
   "name": "untitled-mysekai-fixture",
   "kind": "mysekai_fixture",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-12-05T15:20:20.189280+00:00",
+  "updatedAt": "2026-12-05T15:34:23.619478+00:00",
   "bundleCount": 1640,
-  "fileCount": 8331,
-  "totalBytes": 184610178,
+  "fileCount": 8355,
+  "totalBytes": 184903410,
   "files": [
     {
       "path": "mdl_bir1101_fixture_balloon1/tex_bir1101_fixture_balloon1_1.png",
@@ -4233,6 +4233,54 @@
       "height": null
     },
     {
+      "path": "mdl_bir2103_fixture_balloon1/tex_bir2103_fixture_cube1_1_px.png",
+      "bundleName": "mysekai/fixture/mdl_bir2103_fixture_balloon1",
+      "sha256": "d72d5cf918875598c91c6e4f9145ef97d73e8533027e3ed819387c1e0520402d",
+      "size": 11799,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2103_fixture_balloon1/tex_bir2103_fixture_cube1_1_nx.png",
+      "bundleName": "mysekai/fixture/mdl_bir2103_fixture_balloon1",
+      "sha256": "818297ec666dc5d2608fc585ce1545a4948415ec99d7a9a22fbb90dbded3450f",
+      "size": 11777,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2103_fixture_balloon1/tex_bir2103_fixture_cube1_1_py.png",
+      "bundleName": "mysekai/fixture/mdl_bir2103_fixture_balloon1",
+      "sha256": "21d1f7d2435a735ccbd672fc857094fc24072df015598beed2f45efd0a71e066",
+      "size": 16121,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2103_fixture_balloon1/tex_bir2103_fixture_cube1_1_ny.png",
+      "bundleName": "mysekai/fixture/mdl_bir2103_fixture_balloon1",
+      "sha256": "d6305e1e4757a00df64d31a6203cd1a54bd0f8bf954ca663f6bd5460fc2c60f5",
+      "size": 11958,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2103_fixture_balloon1/tex_bir2103_fixture_cube1_1_pz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2103_fixture_balloon1",
+      "sha256": "c2e303e9601674e5aa5e3b10c1fd7caf6a67c35e19d90e2a275db3cfb91f2505",
+      "size": 10802,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2103_fixture_balloon1/tex_bir2103_fixture_cube1_1_nz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2103_fixture_balloon1",
+      "sha256": "f73d762fcaae9d089afcd5fef0f8dde3ab842b3550aa177e6efb8767fd8f0f4e",
+      "size": 10851,
+      "width": 128,
+      "height": 128
+    },
+    {
       "path": "mdl_bir2103_fixture_cake1/MonoBehaviour.json",
       "bundleName": "mysekai/fixture/mdl_bir2103_fixture_cake1",
       "sha256": "4f6533899a05c47782d01d79889ff7ebeb92b0cb2bcbd45204df190bcd11f984",
@@ -4431,6 +4479,54 @@
       "size": 32424,
       "width": 256,
       "height": 256
+    },
+    {
+      "path": "mdl_bir2106_fixture_balloon1/tex_bir2106_fixture_cube1_1_px.png",
+      "bundleName": "mysekai/fixture/mdl_bir2106_fixture_balloon1",
+      "sha256": "d72d5cf918875598c91c6e4f9145ef97d73e8533027e3ed819387c1e0520402d",
+      "size": 11799,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2106_fixture_balloon1/tex_bir2106_fixture_cube1_1_nx.png",
+      "bundleName": "mysekai/fixture/mdl_bir2106_fixture_balloon1",
+      "sha256": "818297ec666dc5d2608fc585ce1545a4948415ec99d7a9a22fbb90dbded3450f",
+      "size": 11777,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2106_fixture_balloon1/tex_bir2106_fixture_cube1_1_py.png",
+      "bundleName": "mysekai/fixture/mdl_bir2106_fixture_balloon1",
+      "sha256": "21d1f7d2435a735ccbd672fc857094fc24072df015598beed2f45efd0a71e066",
+      "size": 16121,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2106_fixture_balloon1/tex_bir2106_fixture_cube1_1_ny.png",
+      "bundleName": "mysekai/fixture/mdl_bir2106_fixture_balloon1",
+      "sha256": "d6305e1e4757a00df64d31a6203cd1a54bd0f8bf954ca663f6bd5460fc2c60f5",
+      "size": 11958,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2106_fixture_balloon1/tex_bir2106_fixture_cube1_1_pz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2106_fixture_balloon1",
+      "sha256": "c2e303e9601674e5aa5e3b10c1fd7caf6a67c35e19d90e2a275db3cfb91f2505",
+      "size": 10802,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2106_fixture_balloon1/tex_bir2106_fixture_cube1_1_nz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2106_fixture_balloon1",
+      "sha256": "f73d762fcaae9d089afcd5fef0f8dde3ab842b3550aa177e6efb8767fd8f0f4e",
+      "size": 10851,
+      "width": 128,
+      "height": 128
     },
     {
       "path": "mdl_bir2106_fixture_cake1/tex_bir2106_fixture_cake1_emi_dark.png",
@@ -4633,6 +4729,54 @@
       "height": 256
     },
     {
+      "path": "mdl_bir2111_fixture_balloon1/tex_bir2111_fixture_cube1_1_px.png",
+      "bundleName": "mysekai/fixture/mdl_bir2111_fixture_balloon1",
+      "sha256": "d72d5cf918875598c91c6e4f9145ef97d73e8533027e3ed819387c1e0520402d",
+      "size": 11799,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2111_fixture_balloon1/tex_bir2111_fixture_cube1_1_nx.png",
+      "bundleName": "mysekai/fixture/mdl_bir2111_fixture_balloon1",
+      "sha256": "818297ec666dc5d2608fc585ce1545a4948415ec99d7a9a22fbb90dbded3450f",
+      "size": 11777,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2111_fixture_balloon1/tex_bir2111_fixture_cube1_1_py.png",
+      "bundleName": "mysekai/fixture/mdl_bir2111_fixture_balloon1",
+      "sha256": "21d1f7d2435a735ccbd672fc857094fc24072df015598beed2f45efd0a71e066",
+      "size": 16121,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2111_fixture_balloon1/tex_bir2111_fixture_cube1_1_ny.png",
+      "bundleName": "mysekai/fixture/mdl_bir2111_fixture_balloon1",
+      "sha256": "d6305e1e4757a00df64d31a6203cd1a54bd0f8bf954ca663f6bd5460fc2c60f5",
+      "size": 11958,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2111_fixture_balloon1/tex_bir2111_fixture_cube1_1_pz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2111_fixture_balloon1",
+      "sha256": "c2e303e9601674e5aa5e3b10c1fd7caf6a67c35e19d90e2a275db3cfb91f2505",
+      "size": 10802,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2111_fixture_balloon1/tex_bir2111_fixture_cube1_1_nz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2111_fixture_balloon1",
+      "sha256": "f73d762fcaae9d089afcd5fef0f8dde3ab842b3550aa177e6efb8767fd8f0f4e",
+      "size": 10851,
+      "width": 128,
+      "height": 128
+    },
+    {
       "path": "mdl_bir2111_fixture_cake1/MonoBehaviour.json",
       "bundleName": "mysekai/fixture/mdl_bir2111_fixture_cake1",
       "sha256": "ed67b21e3e7be7d1896bfbf9e1156922362b49db160b0eb7f5ce7ab847a5558b",
@@ -4831,6 +4975,54 @@
       "size": 32083,
       "width": 256,
       "height": 256
+    },
+    {
+      "path": "mdl_bir2149_fixture_balloon1/tex_bir2149_fixture_cube1_1_px.png",
+      "bundleName": "mysekai/fixture/mdl_bir2149_fixture_balloon1",
+      "sha256": "d72d5cf918875598c91c6e4f9145ef97d73e8533027e3ed819387c1e0520402d",
+      "size": 11799,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2149_fixture_balloon1/tex_bir2149_fixture_cube1_1_nx.png",
+      "bundleName": "mysekai/fixture/mdl_bir2149_fixture_balloon1",
+      "sha256": "818297ec666dc5d2608fc585ce1545a4948415ec99d7a9a22fbb90dbded3450f",
+      "size": 11777,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2149_fixture_balloon1/tex_bir2149_fixture_cube1_1_py.png",
+      "bundleName": "mysekai/fixture/mdl_bir2149_fixture_balloon1",
+      "sha256": "21d1f7d2435a735ccbd672fc857094fc24072df015598beed2f45efd0a71e066",
+      "size": 16121,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2149_fixture_balloon1/tex_bir2149_fixture_cube1_1_ny.png",
+      "bundleName": "mysekai/fixture/mdl_bir2149_fixture_balloon1",
+      "sha256": "d6305e1e4757a00df64d31a6203cd1a54bd0f8bf954ca663f6bd5460fc2c60f5",
+      "size": 11958,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2149_fixture_balloon1/tex_bir2149_fixture_cube1_1_pz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2149_fixture_balloon1",
+      "sha256": "c2e303e9601674e5aa5e3b10c1fd7caf6a67c35e19d90e2a275db3cfb91f2505",
+      "size": 10802,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mdl_bir2149_fixture_balloon1/tex_bir2149_fixture_cube1_1_nz.png",
+      "bundleName": "mysekai/fixture/mdl_bir2149_fixture_balloon1",
+      "sha256": "f73d762fcaae9d089afcd5fef0f8dde3ab842b3550aa177e6efb8767fd8f0f4e",
+      "size": 10851,
+      "width": 128,
+      "height": 128
     },
     {
       "path": "mdl_bir2149_fixture_cake1/tex_bir2149_fixture_cake1_emi_dark.png",
