@@ -3,7 +3,7 @@
   "name": "untitled-mysekai-fixture",
   "kind": "mysekai_fixture",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-12-05T15:34:23.619478+00:00",
+  "updatedAt": "2026-12-08T02:04:16.562131+09:00",
   "bundleCount": 1640,
   "fileCount": 8355,
   "totalBytes": 184903410,
@@ -24785,12 +24785,13 @@
       "height": null
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/AnimationPlayableAsset(Clone)(Clone).json",
+      "path": "mdl_ext0004_fixture_flowerbed1/Start Animation.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "2724409247c16710c2b4770720f0328d66124268b27104245fa4a770137cac5b",
       "size": 636,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "AnimationPlayableAsset(Clone)(Clone)"
     },
     {
       "path": "mdl_ext0004_fixture_flowerbed1/tex_ext0004_fixture_flowerbed1_2.png",
@@ -24801,12 +24802,13 @@
       "height": 256
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/AnimationPlayableAsset.json",
+      "path": "mdl_ext0004_fixture_flowerbed1/Start Animation_0.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "4269fe3a5b2662136cea2b33f277bccf2ff46119c029785f21758f74ce74e89f",
       "size": 603,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "AnimationPlayableAsset"
     },
     {
       "path": "mdl_ext0004_fixture_flowerbed1/fixture_metadata.json",
@@ -24825,28 +24827,31 @@
       "height": 256
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/AnimationPlayableAsset(Clone)(Clone)(Clone)(Clone)(Clone)(Clone).json",
+      "path": "mdl_ext0004_fixture_flowerbed1/End Animation.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "b49985e9d14e671a1e0c023bf55a8c2013ee8acbdd12394e218a5a2478a7db3d",
       "size": 664,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "AnimationPlayableAsset(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)"
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/AnimationPlayableAsset(Clone)(Clone)(Clone)(Clone).json",
+      "path": "mdl_ext0004_fixture_flowerbed1/End Animation_3.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "405a55940dde84d0576c95f153f9b7fc2353fd8bfdf79c03ae257b5513d3728c",
       "size": 650,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "AnimationPlayableAsset(Clone)(Clone)(Clone)(Clone)"
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/Animation Track.json",
+      "path": "mdl_ext0004_fixture_flowerbed1/Animation Track_Start Animation.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "8ac1e9c322567cc917b0c520dfa37f33a1d6327d7d6d2e063ae3b2bdcffba4a5",
       "size": 4863,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "Animation Track"
     },
     {
       "path": "mdl_ext0004_fixture_flowerbed1/Emoticon Track.json",
@@ -24889,20 +24894,22 @@
       "height": null
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/AnimationPlayableAsset(Clone)(Clone)(Clone)(Clone)-2.json",
+      "path": "mdl_ext0004_fixture_flowerbed1/Loop Animation.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "cdd1ef420151424b7bb33b09c0ef6e6960fdd948ec0e5139171e6d84fad3b557",
       "size": 650,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "AnimationPlayableAsset(Clone)(Clone)(Clone)(Clone)-2"
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/LoopFlagClip.json",
+      "path": "mdl_ext0004_fixture_flowerbed1/LoopFlagClip_1.2167.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "52d6ad3631b1dc00b4b8c9cad28f772ac3f6425564903ec066b2c51e84849b51",
       "size": 228,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "LoopFlagClip"
     },
     {
       "path": "mdl_ext0004_fixture_flowerbed1/CharacterAnimator.json",
@@ -24913,12 +24920,13 @@
       "height": null
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/AnimationPlayableAsset(Clone)(Clone)-2.json",
+      "path": "mdl_ext0004_fixture_flowerbed1/Loop Animation_2.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "b8db8c6db3227311967352707df31f95c16cfe3cab09cf41243724ce20920970",
       "size": 617,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "AnimationPlayableAsset(Clone)(Clone)-2"
     },
     {
       "path": "mdl_ext0004_fixture_flowerbed1/Off.json",
@@ -24937,12 +24945,13 @@
       "height": 256
     },
     {
-      "path": "mdl_ext0004_fixture_flowerbed1/Loop Flag Track.json",
+      "path": "mdl_ext0004_fixture_flowerbed1/Loop Flag Track_LoopFlagClip.json",
       "bundleName": "mysekai/fixture/mdl_ext0004_fixture_flowerbed1",
       "sha256": "eede2e9fd3e70bb910bbffeffc7cc259c7cb3e7b8f0a51117a0d04ec0ea539ec",
       "size": 2614,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "Loop Flag Track"
     },
     {
       "path": "mdl_ext0004_fixture_flowerbed1/loop_timeline.json",
